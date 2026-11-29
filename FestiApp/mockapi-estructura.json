@@ -1,0 +1,65 @@
+{
+  "plataforma": "MockAPI (https://mockapi.io)",
+  "baseUrlEjemplo": "https://<tu-id-proyecto>.mockapi.io/api/v1",
+  "recursos": {
+    "artistas": {
+      "endpoint": "/artistas",
+      "metodosHabilitados": [
+        "GET",
+        "POST"
+      ],
+      "esquema": {
+        "id": "Object ID (autogenerado por MockAPI)",
+        "nombre": "String",
+        "genero": "String",
+        "pais": "String"
+      },
+      "datosInicialesEjemplo": [
+        {
+          "nombre": "Gorillaz",
+          "genero": "Rock Alternativo / Electrónica",
+          "pais": "Reino Unido"
+        },
+        {
+          "nombre": "Twenty One Pilots",
+          "genero": "Pop Alternativo / Rock",
+          "pais": "Estados Unidos"
+        },
+        {
+          "nombre": "Bomba Estéreo",
+          "genero": "Electro Tropical",
+          "pais": "Colombia"
+        }
+      ]
+    },
+    "presentaciones": {
+      "endpoint": "/presentaciones",
+      "metodosHabilitados": [
+        "GET",
+        "POST",
+        "DELETE"
+      ],
+      "esquema": {
+        "id": "Object ID (autogenerado por MockAPI)",
+        "artistaId": "String (clave foránea vinculada a artistas.id)",
+        "escenario": "String",
+        "fecha": "String (YYYY-MM-DD)",
+        "hora": "String (HH:mm)"
+      },
+      "datosInicialesEjemplo": [
+        {
+          "artistaId": "1",
+          "escenario": "Escenario Principal",
+          "fecha": "2026-11-17",
+          "hora": "21:30"
+        },
+        {
+          "artistaId": "2",
+          "escenario": "Escenario Norte",
+          "fecha": "2026-11-18",
+          "hora": "20:00"
+        }
+      ]
+    }
+  }
+}
